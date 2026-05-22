@@ -8,6 +8,7 @@ import com.travelEcom.TravelEco.Service.flight.FlightService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
 import java.util.List;
 @Service
 public class FlightServiceImpl implements FlightService {
@@ -37,22 +38,56 @@ public class FlightServiceImpl implements FlightService {
 
     @Override
     public List<FlightResponse> getAllFlights() {
-
-        return List.of();
+        List<Flight> flights= flightRepository.findAll();
+        List<FlightResponse> responses= new ArrayList<>();
+        for(Flight flight: flights){
+            FlightResponse response = new FlightResponse();
+            response.setId(flight.getId());
+            response.setAirline(flight.getAirline());
+            response.setFromCity(flight.getFromCity());
+            response.setToCity(flight.getToCity());
+            response.setPrice(flight.getPrice());
+            response.setSeatAvailable(flight.getSeatAvailable());
+            responses.add(response);
+        }
+      return responses;
     }
+     //Search Flights
 
     @Override
     public List<FlightResponse> searchFlights(String from, String to) {
-        return List.of();
+        List<Flight> flights= flightRepository.findByFromCityAndToCity(from, to);
+        List<FlightResponse> responses= new ArrayList<>();
+        for(Flight flight: flights){
+            FlightResponse response = new FlightResponse();
+            response.setId(flight.getId());
+            response.setAirline(flight.getAirline());
+            response.setFromCity(flight.getFromCity());
+            response.setToCity(flight.getToCity());
+            response.setPrice(flight.getPrice());
+            response.setSeatAvailable(flight.getSeatAvailable());
+            responses.add(response);
+        }
+        return responses;
     }
 
     @Override
     public FlightResponse getFlightById(Long id) {
-        return null;
+        Flight flight = flightRepository.findById(id).orElseThrow(()-> new RuntimeException("Flight not Found"));
+        FlightResponse response= new FlightResponse();
+        response.setId(flight.getId());
+        response.setAirline(flight.getAirline());
+        response.setFromCity(flight.getFromCity());
+        response.setToCity(flight.getToCity());
+        response.setSeatAvailable(flight.getSeatAvailable());
+
+        return response;
     }
 
     @Override
     public String deleteFlight(Long id) {
-        return "";
+        flightRepository.deleteById(id);
+        return  "Flights deleted Successfully";
+
     }
 }
