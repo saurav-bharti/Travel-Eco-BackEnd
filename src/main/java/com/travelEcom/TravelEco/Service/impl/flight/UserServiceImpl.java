@@ -1,9 +1,8 @@
-package com.travelEcom.TravelEco.Service.impl;
+package com.travelEcom.TravelEco.Service.impl.flight;
 
-import com.travelEcom.TravelEco.Entity.Users;
-import com.travelEcom.TravelEco.Entity.UserSignUp;
-import com.travelEcom.TravelEco.Repositoy.UserRepository;
-import com.travelEcom.TravelEco.Service.UserService;
+import com.travelEcom.TravelEco.Entity.Auth.Users;
+import com.travelEcom.TravelEco.Repositoy.Auth.UserRepository;
+import com.travelEcom.TravelEco.Service.Auth.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

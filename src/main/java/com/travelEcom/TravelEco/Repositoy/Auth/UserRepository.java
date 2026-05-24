@@ -1,6 +1,6 @@
-package com.travelEcom.TravelEco.Repositoy;
+package com.travelEcom.TravelEco.Repositoy.Auth;
 
-import com.travelEcom.TravelEco.Entity.Users;
+import com.travelEcom.TravelEco.Entity.Auth.Users;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

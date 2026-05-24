@@ -1,8 +1,7 @@
 package com.travelEcom.TravelEco.Controller;
 
-import com.travelEcom.TravelEco.Entity.UserSignUp;
-import com.travelEcom.TravelEco.Entity.Users;
-import com.travelEcom.TravelEco.Service.UserService;
+import com.travelEcom.TravelEco.Entity.Auth.Users;
+import com.travelEcom.TravelEco.Service.Auth.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

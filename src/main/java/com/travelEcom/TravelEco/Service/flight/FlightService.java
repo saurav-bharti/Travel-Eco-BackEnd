@@ -1,7 +1,7 @@
 package com.travelEcom.TravelEco.Service.flight;
 
-import com.travelEcom.TravelEco.Entity.flight.dtos.FlightRequest;
-import com.travelEcom.TravelEco.Entity.flight.dtos.FlightResponse;
+import com.travelEcom.TravelEco.Dto.fight.FlightRequest;
+import com.travelEcom.TravelEco.Dto.fight.FlightResponse;
 
 import java.util.List;
 

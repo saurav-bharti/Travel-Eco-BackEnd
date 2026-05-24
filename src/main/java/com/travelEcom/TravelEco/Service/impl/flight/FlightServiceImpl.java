@@ -1,8 +1,8 @@
-package com.travelEcom.TravelEco.Service.impl;
+package com.travelEcom.TravelEco.Service.impl.flight;
 
 import com.travelEcom.TravelEco.Entity.flight.Flight;
-import com.travelEcom.TravelEco.Entity.flight.dtos.FlightRequest;
-import com.travelEcom.TravelEco.Entity.flight.dtos.FlightResponse;
+import com.travelEcom.TravelEco.Dto.fight.FlightRequest;
+import com.travelEcom.TravelEco.Dto.fight.FlightResponse;
 import com.travelEcom.TravelEco.Repositoy.flight.FlightRepository;
 import com.travelEcom.TravelEco.Service.flight.FlightService;
 import org.springframework.beans.factory.annotation.Autowired;
