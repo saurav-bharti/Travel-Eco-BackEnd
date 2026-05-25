@@ -11,12 +11,12 @@ public class UserServiceImpl implements UserService {
     @Autowired
     private UserRepository userRepository;
 
-    @Override
-    public Users userLogin(String name,String  password) {
-        return userRepository
-                .findByNameAndPassword(name, password)
-                .orElse(null);
-    }
+//    @Override
+//    public Users userLogin(String name,String  password) {
+//        return userRepository
+//                .findByNameAndPassword(name, password)
+//                .orElse(null);
+//    }
 
     @Override
     public Users signUp(Users users) {
